@@ -1,15 +1,24 @@
 ![](https://1.bp.blogspot.com/-oekB_Lr6jUI/YCOPssS3stI/AAAAAAAABko/w00tuTT738AME96GeHUykNw4UePOAi8RwCLcBGAsYHQ/s1280/WhatsApp%2BImage%2B2021-02-10%2Bat%2B14.45.57.jpeg)
 
 1. 192.168.10.2/25
-   32-25= 2^7= 128-2= 126
-   IP Network = 192.168.10.0
-   IP Boadcast = 192.168.10.127
-   Subnetmask = 255.255.255.128
-   IP minimal = 192.168.10.1
-   IP maximal = 192.168.10.126
-   IP range = 192.168.10.1-192.168.10.126
-   Host seluruh = 128
-   Host yang aktif = 126
+   
+32-25= 2^7= 128-2= 126
+   
+IP Network = 192.168.10.0
+   
+IP Boadcast = 192.168.10.127
+   
+Subnetmask = 255.255.255.128
+   
+IP minimal = 192.168.10.1
+   
+IP maximal = 192.168.10.126
+   
+IP range = 192.168.10.1-192.168.10.126
+   
+Host seluruh = 128
+   
+Host yang aktif = 126
 
 2. 192.168.20.5/26
    32-26= 2^6= 64-2= 62
