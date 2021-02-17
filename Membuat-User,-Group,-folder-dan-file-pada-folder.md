@@ -1,4 +1,4 @@
-1. buat 3 kelompok yang terdiri dari group menggunakan perintah **groupadd**, folder dengan perintah **mkdir -p**, dan user menggunakan perintah **useradd** bersamaan. lalu gabung semua user dalam satu folder dan group menggunakan perintah **usermod -a (user) -d (folder) -G (group)**
+1. buat 3 kelompok yang terdiri dari group menggunakan perintah **groupadd**, folder dengan perintah **mkdir**, dan user menggunakan perintah **useradd** bersamaan. lalu gabung semua user dalam satu folder dan group menggunakan perintah **usermod -a (user) -d (folder) -G (group)**
 
 ![](https://github.com/anggifha/prakerin/blob/main/Screenshot_1.png)
 
