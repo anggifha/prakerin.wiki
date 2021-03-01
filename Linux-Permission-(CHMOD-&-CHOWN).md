@@ -6,6 +6,30 @@ Group: Semua pengguna yang merupakan anggota dalam grup yang sama.
 
 Others : Semua pengguna lainnya dalam sistem yang bukan owner atau member dari sebuah group.
 
+1. buat 3 kelompok yang terdiri dari group menggunakan perintah **groupadd**, folder dengan perintah **mkdir**, dan user menggunakan perintah **useradd** bersamaan. lalu gabung semua user dalam satu folder dan group menggunakan perintah **usermod -a (user) -d (folder) -G (group)**
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_1.png)
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_2.png)
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_3.png)
+
+2. masuk ke folder dengan perintah cd dan buat file didalamnya menggunakan touch dan saat keluar folder menggunakan cd ..
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_4.png)
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_5.png)
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_6.png)
+
+3. terakhir, untuk melihat hasil dari group, folder, user dan file bisa menggunakan perintah cat /etc/group
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_7.png)
+
+maka hasilnya akan seperti ini
+
+![](https://github.com/anggifha/prakerin/blob/main/Screenshot_8.png)
+
 Perintah CHOWN dan CHMOD pada sistem operasi linux digunakan untuk mengatur hak akses dan kepemilikan file dan folder di dalam Linux. sekilas CHOWN dan CHMOD memiliki fungsi yang sama padahal tidak. 
 
 1. **Chmod** merupakan perintah di Linux yang namanya berasal dari kata change mode (ubah mode). Perintah ini digunakan untuk mengubah mode dari file atau folder. Ada tiga jenis hak akses yang biasanya dipakai chmod beserta simbolnya, yaitu:
