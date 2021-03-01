@@ -43,7 +43,7 @@ untuk menampilkan informasi sistem operasi.
 
 ![](https://github.com/anggifha/prakerin/blob/main/Screenshot_9.png)
 
-10. **w*
+10. **w**
 untuk menampilkan informasi tentang user yang saat ini masuk dan apa saja yang di lakukan setiap user.
 
 ![](https://github.com/anggifha/prakerin/blob/main/Screenshot_10.png)
@@ -53,10 +53,10 @@ untuk menampilkan siapa saja yang sedang login atau menampilkan user yang saat i
 
 ![](https://github.com/anggifha/prakerin/blob/main/Screenshot_11.png)
 
-12. **cd**
-untuk masuk ke direktori atau folder yang di inginkan.
+12. **last**
+untuk mengetahui siapa saja yang login dan apa yang dia lakukan
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_12.png)
+![](https://1.bp.blogspot.com/-I1aYEhLWx-4/XWfF4AaIZKI/AAAAAAAAASI/9iNBCkIeohkVQlmoPjbzXeYsGIrJxUclACLcBGAs/s1600/47.png)
 
 13. **rm -r**
 untuk menghapus folder yang telah di buat.
