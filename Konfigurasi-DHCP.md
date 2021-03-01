@@ -51,7 +51,7 @@ langsung saja ke konfigurasinya:
 
 ![](https://github.com/anggifha/prakerin/blob/main/15.png)
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_2.png)
+![](https://github.com/anggifha/prakerin/blob/main/16.png)
 
 dan ubah ip nya
 
