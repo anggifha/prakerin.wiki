@@ -6,52 +6,52 @@ untuk masuk ke super user dengan memasukan password root
 2. **mkdir**
 untuk membuat direktori
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_1.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(2).png)
 
 3. **ls**
 untuk menampilkan list direktori
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_2.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(3).png)
 
 4. **cd**
 cd untuk mengubah direktori
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_3.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(4).png)
 
 5. **pwd**
 pwd dari singkatan print work directory untuk mencetak nama direktori saat ini
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_5.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(5).png)
 
 6. **Touch** 
 untuk membuat File.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_6.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(6).png)
 
 7. **id** 
 untuk melihat identitas diri(nomor id dan group id).
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_7.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(7).png)
 
 8. **hostname**
 untuk menampilkan nama host/network.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_8.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(8).png)
 
 9. **uname**
 untuk menampilkan informasi sistem operasi.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_9.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(9).png)
 
 10. **w**
 untuk menampilkan informasi tentang user yang saat ini masuk dan apa saja yang di lakukan setiap user.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_10.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(10).png)
 
 11. **who**
 untuk menampilkan siapa saja yang sedang login atau menampilkan user yang saat ini sedang di pakai.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_11.png)
+![](https://github.com/anggifha/prakerin/blob/main/pd%20(11).png)
 
 12. **last**
 untuk mengetahui siapa saja yang login dan apa yang dia lakukan
