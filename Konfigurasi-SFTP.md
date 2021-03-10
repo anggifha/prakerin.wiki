@@ -1,8 +1,8 @@
 SFTP (SSH File Transfer Protocol) atau Secure File Transfer Protocol Tool ini adalah sistem protokol yang terpisah dari FTP, tapi bekerja menggunakan cara yang sama. Tujuan SFTP adalah untuk mengamankan pengiriman atau pertukaran informasi antara server dengan klien.
 
 Perbedaan SFTP dengan FTP terletak pada bagian Port dan Keamanan.
-*Pada bagian port, SFTP menggunakan port 22 sedangkan FTP menggunakan port 21.
-*Pada bagian keamanan, file yang terkirim melalui SFTP akan ter-enkripsi jadi lebih aman sedangkan file yang terkirim melalui FTP tidak ter-enkripsi.
+* Pada bagian port, SFTP menggunakan port 22 sedangkan FTP menggunakan port 21.
+* Pada bagian keamanan, file yang terkirim melalui SFTP akan ter-enkripsi jadi lebih aman sedangkan file yang terkirim melalui FTP tidak ter-enkripsi.
 
 Langkah-langkah Konfigurasi
 
