@@ -5,7 +5,7 @@ Langkah-langkah konfigurasi:
 
 ![](https://github.com/anggifha/prakerin/blob/main/1.%20login.jpg)
 
-2. Install paket proFTP dengan perintah **apt-get install proftpd**
+2. Install paket proFTP dengan perintah **apt-get install proftpd** masukan password baru di kotak yang dimerahi.
 
 3. Buatlah user baru dengan perintah **adduser namauser**
 
