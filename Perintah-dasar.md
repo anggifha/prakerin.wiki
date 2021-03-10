@@ -153,12 +153,12 @@ untuk mencari paket yang cocok dalam daftar paket yang tersedia.
 31. **apt-get install zip**
 untuk menginstall paket zip.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_33.png)
+![](https://github.com/anggifha/prakerin/blob/main/zip.png)
 
 32. **apt-get remove zip**
 untuk menghapus installasi paket.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_34.png)
+![](https://github.com/anggifha/prakerin/blob/main/zip%206.png)
 
 33. **ps ax**
 untuk menampilkan insformasi proses yang sedang berjalan.
@@ -173,17 +173,17 @@ untuk mencari intruksi manual dari perintah yang di cari.
 35. **zip -r comandline.zip comandline**
 untuk mengompress file ke arsip zip.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_37.png)
+![](https://github.com/anggifha/prakerin/blob/main/zip%203.png)
 
 36. **unzip -e comandline.zip**
 untuk meng-ekstrak file zip ke arsip zip.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_38.png)
+![](https://github.com/anggifha/prakerin/blob/main/zip%204.png)
 
 37. **tar**
 untuk mengompress serangkaian file dan folder.
 
-![](https://github.com/anggifha/prakerin/blob/main/Screenshot_39.png)
+![](https://github.com/anggifha/prakerin/blob/main/zip%207.png)
 
 38. **reboot**
 untuk merestart
