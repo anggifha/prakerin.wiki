@@ -60,7 +60,7 @@ Langkah-langkah Konfigurasi
 
 14. Masuk kedalam direktori dan coba men-drag file ke dalam folder direktori
 
-![](https://github.com/anggifha/prakerin/blob/main/15s.jpg)
+![](https://github.com/anggifha/prakerin/blob/main/13s.jpg)
 
 15. lalu login dengan user pada group yang berbeda
 
